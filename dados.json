@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T09:48:16-03:00",
+  "atualizado_em": "2026-11-30T17:35:56-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -158,8 +158,8 @@
         {
           "nome": "NAYARA GASPAROTTO NASCIMENTO",
           "situacao": "Em serviço",
-          "dias_presenciais": "Terça - 10:00 às 19:00; Quinta - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "Quinta - 10:00 às 19:00",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "nayara.gasparotto@unifesp.br",
           "ramal": 6110
         }
@@ -565,21 +565,6 @@
           ]
         },
         {
-          "nome": "Eventos e Divulgação",
-          "servidores": [
-            {
-              "nome": "NAYARA GASPAROTTO NASCIMENTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Gestão com Pessoas",
           "servidores": [
             {
@@ -873,6 +858,16 @@
         {
           "nome": "Direção Administrativa",
           "servidores": [
+            {
+              "nome": "MARCOS KOCHLEITNER",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": true
+                }
+              ]
+            },
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
               "horarios": [
@@ -1399,21 +1394,6 @@
             },
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Eventos e Divulgação",
-          "servidores": [
-            {
-              "nome": "NAYARA GASPAROTTO NASCIMENTO",
               "horarios": [
                 {
                   "inicio": "10:00",
