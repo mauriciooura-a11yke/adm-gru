@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T07:42:48-03:00",
+  "atualizado_em": "2026-11-30T09:46:14-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -8,8 +8,8 @@
         {
           "nome": "JULIANA DA COSTA SANTOS",
           "situacao": "Em serviço",
-          "dias_presenciais": "Sexta - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "juliana.costa31@unifesp.br",
           "ramal": ""
         }
@@ -22,8 +22,8 @@
         {
           "nome": "MICHELE LOPES DA CRUZ",
           "situacao": "Em serviço",
-          "dias_presenciais": "Quarta - 08:00 às 17:00",
-          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
+          "dias_presenciais": "Quinta - 08:00 às 17:00",
+          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "michele.lopes@unifesp.br",
           "ramal": ""
         },
@@ -194,8 +194,8 @@
         {
           "nome": "ELIANE LINO DOS SANTOS",
           "situacao": "Em serviço",
-          "dias_presenciais": "Quinta - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "Quarta - 10:00 às 19:00",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "eliane.lino@unifesp.br",
           "ramal": 6171
         },
@@ -254,8 +254,8 @@
         {
           "nome": "JULIANA DA COSTA SANTOS",
           "situacao": "Em serviço",
-          "dias_presenciais": "Sexta - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "juliana.costa31@unifesp.br",
           "ramal": ""
         },
@@ -431,6 +431,16 @@
                   "inicio": "10:00",
                   "fim": "19:00",
                   "extra": false
+                }
+              ]
+            },
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": true
                 }
               ]
             }
@@ -661,16 +671,6 @@
           "nome": "Compras",
           "servidores": [
             {
-              "nome": "MICHELE LOPES DA CRUZ",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
               "nome": "ROGERIO YOSHIDA",
               "horarios": [
                 {
@@ -747,6 +747,21 @@
             },
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Gestão com Pessoas",
+          "servidores": [
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -841,6 +856,21 @@
       "semana": "atual",
       "setores": [
         {
+          "nome": "Compras",
+          "servidores": [
+            {
+              "nome": "MICHELE LOPES DA CRUZ",
+              "horarios": [
+                {
+                  "inicio": "08:00",
+                  "fim": "17:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Controladoria",
           "servidores": [
             {
@@ -900,16 +930,6 @@
           "servidores": [
             {
               "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
-              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1007,7 +1027,7 @@
                 {
                   "inicio": "10:00",
                   "fim": "19:00",
-                  "extra": false
+                  "extra": true
                 }
               ]
             }
@@ -1112,7 +1132,7 @@
                 {
                   "inicio": "10:00",
                   "fim": "19:00",
-                  "extra": false
+                  "extra": true
                 }
               ]
             }
@@ -1516,16 +1536,6 @@
           "nome": "Compras",
           "servidores": [
             {
-              "nome": "MICHELE LOPES DA CRUZ",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
               "nome": "ROGERIO YOSHIDA",
               "horarios": [
                 {
@@ -1602,6 +1612,21 @@
             },
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Gestão com Pessoas",
+          "servidores": [
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1696,6 +1721,21 @@
       "semana": "proxima",
       "setores": [
         {
+          "nome": "Compras",
+          "servidores": [
+            {
+              "nome": "MICHELE LOPES DA CRUZ",
+              "horarios": [
+                {
+                  "inicio": "08:00",
+                  "fim": "17:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Controladoria",
           "servidores": [
             {
@@ -1755,16 +1795,6 @@
           "servidores": [
             {
               "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
-              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1854,21 +1884,6 @@
       "semana": "proxima",
       "setores": [
         {
-          "nome": "Almoxarifado",
-          "servidores": [
-            {
-              "nome": "JULIANA DA COSTA SANTOS",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Compras",
           "servidores": [
             {
@@ -1952,21 +1967,6 @@
                 {
                   "inicio": "10:00",
                   "fim": "16:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Patrimônio",
-          "servidores": [
-            {
-              "nome": "JULIANA DA COSTA SANTOS",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
                   "extra": false
                 }
               ]
