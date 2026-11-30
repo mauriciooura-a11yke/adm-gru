@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-11-30T09:46:14-03:00",
+  "atualizado_em": "2026-11-30T09:48:16-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -194,8 +194,8 @@
         {
           "nome": "ELIANE LINO DOS SANTOS",
           "situacao": "Em serviço",
-          "dias_presenciais": "Quarta - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "Quinta - 10:00 às 19:00",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "eliane.lino@unifesp.br",
           "ramal": 6171
         },
@@ -758,21 +758,6 @@
           ]
         },
         {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "ELIANE LINO DOS SANTOS",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Segurança do Trabalho",
           "servidores": [
             {
@@ -930,6 +915,16 @@
           "servidores": [
             {
               "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            },
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1623,21 +1618,6 @@
           ]
         },
         {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "ELIANE LINO DOS SANTOS",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Segurança do Trabalho",
           "servidores": [
             {
@@ -1795,6 +1775,16 @@
           "servidores": [
             {
               "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            },
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
