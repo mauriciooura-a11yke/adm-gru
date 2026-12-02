@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-02T10:45:41-03:00",
+  "atualizado_em": "2026-12-02T11:05:21-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -75,7 +75,7 @@
         },
         {
           "nome": "RUTE DOURADO LOPES",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Quarta - 08:30 às 17:30",
           "dias_teletrabalho": "Segunda - 07:00 às 16:00; Terça - 07:00 às 16:00; Quinta - 07:00 às 16:00; Sexta - 07:00 às 16:00",
           "contato_chat": "dourado.lopes@unifesp.br",
@@ -378,16 +378,6 @@
                   "extra": false
                 }
               ]
-            },
-            {
-              "nome": "RUTE DOURADO LOPES",
-              "horarios": [
-                {
-                  "inicio": "08:30",
-                  "fim": "17:30",
-                  "extra": false
-                }
-              ]
             }
           ]
         },
@@ -507,7 +497,12 @@
           ]
         }
       ],
-      "excecoes": []
+      "excecoes": [
+        {
+          "setor": "Contratos",
+          "nome": "RUTE DOURADO LOPES"
+        }
+      ]
     },
     {
       "data": "2026-12-03",
@@ -534,6 +529,21 @@
                   "inicio": "07:00",
                   "fim": "16:00",
                   "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Contratos",
+          "servidores": [
+            {
+              "nome": "RUTE DOURADO LOPES",
+              "horarios": [
+                {
+                  "inicio": "08:30",
+                  "fim": "17:30",
+                  "extra": true
                 }
               ]
             }
