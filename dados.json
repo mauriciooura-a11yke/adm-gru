@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T10:38:25-03:00",
+  "atualizado_em": "2026-12-14T10:39:35-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -290,8 +290,8 @@
         {
           "nome": "HORACIO JORGE CORREA DE SOUZA",
           "situacao": "Em serviço",
-          "dias_presenciais": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quinta - 10:00 às 19:00",
-          "dias_teletrabalho": "Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "Segunda - 10:00 às 19:00; Quinta - 10:00 às 19:00",
+          "dias_teletrabalho": "Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "horacio.souza@unifesp.br",
           "ramal": 6112
         },
@@ -627,16 +627,6 @@
         {
           "nome": "Serviços Gerais",
           "servidores": [
-            {
-              "nome": "HORACIO JORGE CORREA DE SOUZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
             {
               "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
               "horarios": [
@@ -1467,16 +1457,6 @@
         {
           "nome": "Serviços Gerais",
           "servidores": [
-            {
-              "nome": "HORACIO JORGE CORREA DE SOUZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
             {
               "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
               "horarios": [
