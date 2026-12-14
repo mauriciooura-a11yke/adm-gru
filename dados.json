@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T10:39:35-03:00",
+  "atualizado_em": "2026-12-14T12:25:49-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -30,8 +30,8 @@
         {
           "nome": "ROGERIO YOSHIDA",
           "situacao": "Em serviço",
-          "dias_presenciais": "Quarta - 06:00 às 16:00",
-          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
+          "dias_presenciais": "Quinta - 07:00 às 16:00",
+          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "rogerio.yoshida@unifesp.br",
           "ramal": 6131
         },
@@ -128,8 +128,8 @@
         {
           "nome": "MARCOS KOCHLEITNER",
           "situacao": "Em serviço",
-          "dias_presenciais": "Terça - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "Quinta - 10:00 às 19:00",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "marcos.k@unifesp.br",
           "ramal": 6102
         },
@@ -410,6 +410,16 @@
           "nome": "Direção Administrativa",
           "servidores": [
             {
+              "nome": "MARCOS KOCHLEITNER",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": true
+                }
+              ]
+            },
+            {
               "nome": "MARISA LARANJEIRA BARBOZA",
               "horarios": [
                 {
@@ -558,16 +568,6 @@
           "nome": "Direção Administrativa",
           "servidores": [
             {
-              "nome": "MARCOS KOCHLEITNER",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
               "nome": "MARISA LARANJEIRA BARBOZA",
               "horarios": [
                 {
@@ -582,6 +582,16 @@
         {
           "nome": "Gestão com Pessoas",
           "servidores": [
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": true
+                }
+              ]
+            },
             {
               "nome": "SHEILA MARQUES FEITOSA",
               "horarios": [
@@ -691,16 +701,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
-              "nome": "ROGERIO YOSHIDA",
-              "horarios": [
-                {
-                  "inicio": "06:00",
-                  "fim": "16:00",
                   "extra": false
                 }
               ]
@@ -876,6 +876,21 @@
       "semana": "atual",
       "setores": [
         {
+          "nome": "Compras",
+          "servidores": [
+            {
+              "nome": "ROGERIO YOSHIDA",
+              "horarios": [
+                {
+                  "inicio": "07:00",
+                  "fim": "16:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Controladoria",
           "servidores": [
             {
@@ -893,6 +908,16 @@
         {
           "nome": "Direção Administrativa",
           "servidores": [
+            {
+              "nome": "MARCOS KOCHLEITNER",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            },
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
               "horarios": [
@@ -1388,16 +1413,6 @@
           "nome": "Direção Administrativa",
           "servidores": [
             {
-              "nome": "MARCOS KOCHLEITNER",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
               "nome": "MARISA LARANJEIRA BARBOZA",
               "horarios": [
                 {
@@ -1521,16 +1536,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            },
-            {
-              "nome": "ROGERIO YOSHIDA",
-              "horarios": [
-                {
-                  "inicio": "06:00",
-                  "fim": "16:00",
                   "extra": false
                 }
               ]
@@ -1706,6 +1711,21 @@
       "semana": "proxima",
       "setores": [
         {
+          "nome": "Compras",
+          "servidores": [
+            {
+              "nome": "ROGERIO YOSHIDA",
+              "horarios": [
+                {
+                  "inicio": "07:00",
+                  "fim": "16:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Controladoria",
           "servidores": [
             {
@@ -1723,6 +1743,16 @@
         {
           "nome": "Direção Administrativa",
           "servidores": [
+            {
+              "nome": "MARCOS KOCHLEITNER",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            },
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
               "horarios": [
