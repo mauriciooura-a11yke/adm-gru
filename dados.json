@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13T23:57:47-03:00",
+  "atualizado_em": "2026-12-14T08:54:45-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -306,14 +306,14 @@
         {
           "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
           "situacao": "Em serviço",
-          "dias_presenciais": "Segunda - 10:00 às 19:00",
-          "dias_teletrabalho": "Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
+          "dias_presenciais": "Terça - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_teletrabalho": "Segunda - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00",
           "contato_chat": "juciane.meira@unifesp.br",
           "ramal": "Serviços Gerais"
         },
         {
           "nome": "LUIZ CARLOS ROSSI",
-          "situacao": "Em serviço",
+          "situacao": "Férias",
           "dias_presenciais": "Quinta - 10:00 às 19:00",
           "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "rossi@unifesp.br",
@@ -482,21 +482,6 @@
           ]
         },
         {
-          "nome": "Serviços Gerais",
-          "servidores": [
-            {
-              "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Tecnologia da Informação",
           "servidores": [
             {
@@ -629,6 +614,16 @@
           "servidores": [
             {
               "nome": "HORACIO JORGE CORREA DE SOUZA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            },
+            {
+              "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1139,6 +1134,21 @@
           ]
         },
         {
+          "nome": "Serviços Gerais",
+          "servidores": [
+            {
+              "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
           "nome": "Tecnologia da Informação",
           "servidores": [
             {
@@ -1297,21 +1307,6 @@
           ]
         },
         {
-          "nome": "Serviços Gerais",
-          "servidores": [
-            {
-              "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Tecnologia da Informação",
           "servidores": [
             {
@@ -1444,6 +1439,16 @@
           "servidores": [
             {
               "nome": "HORACIO JORGE CORREA DE SOUZA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            },
+            {
+              "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1947,6 +1952,21 @@
                 {
                   "inicio": "09:00",
                   "fim": "18:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Serviços Gerais",
+          "servidores": [
+            {
+              "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
                   "extra": false
                 }
               ]
