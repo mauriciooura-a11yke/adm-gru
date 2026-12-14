@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14T09:29:18-03:00",
+  "atualizado_em": "2026-12-14T09:58:13-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -305,7 +305,7 @@
         },
         {
           "nome": "JUCIANE MEIRA COSTA OLIVEIRA",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Terça - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "dias_teletrabalho": "Segunda - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00",
           "contato_chat": "juciane.meira@unifesp.br",
