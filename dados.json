@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:33:27-03:00",
+  "atualizado_em": "2026-12-16T12:20:19-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -1302,21 +1302,6 @@
           ]
         },
         {
-          "nome": "Serviços Gerais",
-          "servidores": [
-            {
-              "nome": "IVAN FERREIRA DE SALES LOPES",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Tecnologia da Informação",
           "servidores": [
             {
@@ -1362,7 +1347,12 @@
           ]
         }
       ],
-      "excecoes": []
+      "excecoes": [
+        {
+          "setor": "Serviços Gerais",
+          "nome": "IVAN FERREIRA DE SALES LOPES"
+        }
+      ]
     },
     {
       "data": "2026-12-24",
