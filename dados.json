@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-16T10:30:12-03:00",
+  "atualizado_em": "2026-12-16T10:32:50-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -665,26 +665,6 @@
           ]
         },
         {
-          "nome": "Infraestrutura",
-          "servidores": [
-            {
-              "nome": "PAULO DE OLIVEIRA DOURADO",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": false
-                },
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": true
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Segurança do Trabalho",
           "servidores": [
             {
@@ -750,7 +730,12 @@
           ]
         }
       ],
-      "excecoes": []
+      "excecoes": [
+        {
+          "setor": "Infraestrutura",
+          "nome": "PAULO DE OLIVEIRA DOURADO"
+        }
+      ]
     },
     {
       "data": "2026-12-18",
