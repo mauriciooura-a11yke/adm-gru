@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-24T13:37:00-03:00",
+  "atualizado_em": "2026-12-24T13:37:54-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -157,7 +157,7 @@
         },
         {
           "nome": "NAYARA GASPAROTTO NASCIMENTO",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Quinta - 10:00 às 19:00",
           "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "nayara.gasparotto@unifesp.br",
@@ -408,16 +408,6 @@
                   "extra": false
                 }
               ]
-            },
-            {
-              "nome": "NAYARA GASPAROTTO NASCIMENTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
             }
           ]
         },
@@ -515,6 +505,10 @@
         {
           "setor": "Compras",
           "nome": "MICHELE LOPES DA CRUZ"
+        },
+        {
+          "setor": "Eventos e Divulgação",
+          "nome": "NAYARA GASPAROTTO NASCIMENTO"
         }
       ]
     },
