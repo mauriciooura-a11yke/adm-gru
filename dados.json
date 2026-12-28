@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-26T23:57:57-03:00",
+  "atualizado_em": "2026-12-27T23:57:46-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -313,7 +313,7 @@
         },
         {
           "nome": "LUIZ CARLOS ROSSI",
-          "situacao": "Férias",
+          "situacao": "Em serviço",
           "dias_presenciais": "Quinta - 10:00 às 19:00",
           "dias_teletrabalho": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "rossi@unifesp.br",
