@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T13:02:04-03:00",
+  "atualizado_em": "2026-12-28T13:53:47-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -135,7 +135,7 @@
         },
         {
           "nome": "MARISA LARANJEIRA BARBOZA",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "dias_teletrabalho": "",
           "contato_chat": "adm.guarulhos@unifesp.br",
@@ -407,21 +407,6 @@
           ]
         },
         {
-          "nome": "Direção Administrativa",
-          "servidores": [
-            {
-              "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Eventos e Divulgação",
           "servidores": [
             {
@@ -512,7 +497,12 @@
           ]
         }
       ],
-      "excecoes": []
+      "excecoes": [
+        {
+          "setor": "Direção Administrativa",
+          "nome": "MARISA LARANJEIRA BARBOZA"
+        }
+      ]
     },
     {
       "data": "2026-12-29",
@@ -538,21 +528,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Direção Administrativa",
-          "servidores": [
-            {
-              "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
                   "extra": false
                 }
               ]
@@ -645,7 +620,12 @@
           ]
         }
       ],
-      "excecoes": []
+      "excecoes": [
+        {
+          "setor": "Direção Administrativa",
+          "nome": "MARISA LARANJEIRA BARBOZA"
+        }
+      ]
     },
     {
       "data": "2026-12-30",
@@ -686,21 +666,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Direção Administrativa",
-          "servidores": [
-            {
-              "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
                   "extra": false
                 }
               ]
@@ -781,6 +746,10 @@
         {
           "setor": "Direção Administrativa",
           "nome": "JANETE CRISTINA MELO MARQUES"
+        },
+        {
+          "setor": "Direção Administrativa",
+          "nome": "MARISA LARANJEIRA BARBOZA"
         }
       ]
     },
@@ -798,21 +767,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Direção Administrativa",
-          "servidores": [
-            {
-              "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
                   "extra": false
                 }
               ]
@@ -917,6 +871,10 @@
       ],
       "excecoes": [
         {
+          "setor": "Direção Administrativa",
+          "nome": "MARISA LARANJEIRA BARBOZA"
+        },
+        {
           "setor": "Compras",
           "nome": "MICHELE LOPES DA CRUZ"
         }
@@ -966,21 +924,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Direção Administrativa",
-          "servidores": [
-            {
-              "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
                   "extra": false
                 }
               ]
@@ -1058,7 +1001,12 @@
           ]
         }
       ],
-      "excecoes": []
+      "excecoes": [
+        {
+          "setor": "Direção Administrativa",
+          "nome": "MARISA LARANJEIRA BARBOZA"
+        }
+      ]
     },
     {
       "data": "2027-01-04",
