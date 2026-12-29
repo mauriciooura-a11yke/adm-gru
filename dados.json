@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-28T13:53:47-03:00",
+  "atualizado_em": "2026-12-28T23:57:57-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -128,8 +128,8 @@
         {
           "nome": "MARCOS KOCHLEITNER",
           "situacao": "Em serviço",
-          "dias_presenciais": "Terça - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "marcos.k@unifesp.br",
           "ramal": 6102
         },
