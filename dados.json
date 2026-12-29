@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T11:44:53-03:00",
+  "atualizado_em": "2026-12-29T12:16:21-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -60,7 +60,7 @@
         {
           "nome": "JUNIVON JANUARIO FERREIRA",
           "situacao": "Em serviço",
-          "dias_presenciais": "Quarta - 10:00 às 19:00",
+          "dias_presenciais": "",
           "dias_teletrabalho": "",
           "contato_chat": "junivon.ferreira@unifesp.br",
           "ramal": 6143
@@ -201,7 +201,7 @@
         },
         {
           "nome": "SHEILA MARQUES FEITOSA",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Terça - 10:00 às 19:00",
           "dias_teletrabalho": "Segunda - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "sheila.marques@unifesp.br",
@@ -392,21 +392,6 @@
           ]
         },
         {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "SHEILA MARQUES FEITOSA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Patrimônio",
           "servidores": [
             {
@@ -481,6 +466,10 @@
         {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
+        },
+        {
+          "setor": "Gestão com Pessoas",
+          "nome": "SHEILA MARQUES FEITOSA"
         }
       ]
     },
@@ -492,16 +481,6 @@
         {
           "nome": "Contratos",
           "servidores": [
-            {
-              "nome": "JUNIVON JANUARIO FERREIRA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
             {
               "nome": "RUTE DOURADO LOPES",
               "horarios": [
@@ -758,21 +737,6 @@
           ]
         },
         {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "16:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Segurança do Trabalho",
           "servidores": [
             {
@@ -821,6 +785,10 @@
         {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
+        },
+        {
+          "setor": "Gestão com Pessoas",
+          "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO"
         }
       ]
     },
@@ -1073,16 +1041,6 @@
         {
           "nome": "Contratos",
           "servidores": [
-            {
-              "nome": "JUNIVON JANUARIO FERREIRA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            },
             {
               "nome": "RUTE DOURADO LOPES",
               "horarios": [
