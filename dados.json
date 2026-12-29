@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:34:06-03:00",
+  "atualizado_em": "2026-12-29T13:16:13-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -202,16 +202,16 @@
         {
           "nome": "SHEILA MARQUES FEITOSA",
           "situacao": "Sem atendimento presencial",
-          "dias_presenciais": "Terça - 10:00 às 19:00",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "sheila.marques@unifesp.br",
           "ramal": 6175
         },
         {
           "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO",
           "situacao": "Em serviço",
-          "dias_presenciais": "Sexta - 10:00 às 16:00",
-          "dias_teletrabalho": "Segunda - 07:00 às 13:00; Terça - 07:00 às 13:00; Quarta - 07:29 às 13:00; Quinta - 07:00 às 13:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 07:00 às 13:00; Terça - 07:00 às 13:00; Quarta - 07:29 às 13:00; Quinta - 07:00 às 13:00; Sexta - 10:00 às 16:00",
           "contato_chat": "tatiane.macedo@unifesp.br",
           "ramal": 6173
         }
@@ -466,10 +466,6 @@
         {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
-        },
-        {
-          "setor": "Gestão com Pessoas",
-          "nome": "SHEILA MARQUES FEITOSA"
         }
       ]
     },
@@ -478,21 +474,6 @@
       "dia_semana": "Quarta",
       "semana": "atual",
       "setores": [
-        {
-          "nome": "Contratos",
-          "servidores": [
-            {
-              "nome": "RUTE DOURADO LOPES",
-              "horarios": [
-                {
-                  "inicio": "08:30",
-                  "fim": "17:30",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
         {
           "nome": "Controladoria",
           "servidores": [
@@ -590,6 +571,10 @@
         {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
+        },
+        {
+          "setor": "Contratos",
+          "nome": "RUTE DOURADO LOPES"
         }
       ]
     },
@@ -789,10 +774,6 @@
         {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
-        },
-        {
-          "setor": "Gestão com Pessoas",
-          "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO"
         }
       ]
     },
@@ -939,21 +920,6 @@
           "servidores": [
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "SHEILA MARQUES FEITOSA",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1352,21 +1318,6 @@
                 {
                   "inicio": "08:00",
                   "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "16:00",
                   "extra": false
                 }
               ]
