@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T12:16:21-03:00",
+  "atualizado_em": "2026-12-29T12:34:06-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -194,8 +194,8 @@
         {
           "nome": "ELIANE LINO DOS SANTOS",
           "situacao": "Em serviço",
-          "dias_presenciais": "",
-          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "Quarta - 10:00 às 19:00",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "eliane.lino@unifesp.br",
           "ramal": 6171
         },
@@ -575,6 +575,10 @@
         }
       ],
       "excecoes": [
+        {
+          "setor": "Gestão com Pessoas",
+          "nome": "ELIANE LINO DOS SANTOS"
+        },
         {
           "setor": "Serviços Gerais",
           "nome": "IVAN FERREIRA DE SALES LOPES"
@@ -1073,6 +1077,21 @@
           "servidores": [
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
+              "horarios": [
+                {
+                  "inicio": "10:00",
+                  "fim": "19:00",
+                  "extra": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "nome": "Gestão com Pessoas",
+          "servidores": [
+            {
+              "nome": "ELIANE LINO DOS SANTOS",
               "horarios": [
                 {
                   "inicio": "10:00",
