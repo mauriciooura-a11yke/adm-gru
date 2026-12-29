@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T10:45:03-03:00",
+  "atualizado_em": "2026-12-29T11:44:53-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -150,8 +150,8 @@
         {
           "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
           "situacao": "Em serviço",
-          "dias_presenciais": "Segunda - 10:00 às 19:00; Quinta - 10:00 às 19:00",
-          "dias_teletrabalho": "Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "csanto@unifesp.br",
           "ramal": 6170
         },
@@ -186,8 +186,8 @@
         {
           "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
           "situacao": "Em serviço",
-          "dias_presenciais": "Segunda - 10:00 às 19:00; Quinta - 10:00 às 19:00",
-          "dias_teletrabalho": "Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
+          "dias_presenciais": "",
+          "dias_teletrabalho": "Segunda - 10:00 às 19:00; Terça - 10:00 às 19:00; Quarta - 10:00 às 19:00; Quinta - 10:00 às 19:00; Sexta - 10:00 às 19:00",
           "contato_chat": "csanto@unifesp.br",
           "ramal": 6170
         },
@@ -631,36 +631,6 @@
           ]
         },
         {
-          "nome": "Eventos e Divulgação",
-          "servidores": [
-            {
-              "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Segurança do Trabalho",
           "servidores": [
             {
@@ -889,36 +859,6 @@
           "servidores": [
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Eventos e Divulgação",
-          "servidores": [
-            {
-              "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
               "horarios": [
                 {
                   "inicio": "10:00",
@@ -1298,36 +1238,6 @@
           "servidores": [
             {
               "nome": "MARISA LARANJEIRA BARBOZA",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Eventos e Divulgação",
-          "servidores": [
-            {
-              "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
-              "horarios": [
-                {
-                  "inicio": "10:00",
-                  "fim": "19:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Gestão com Pessoas",
-          "servidores": [
-            {
-              "nome": "CARMELITA MARIA DO ESPIRITO SANTO",
               "horarios": [
                 {
                   "inicio": "10:00",
