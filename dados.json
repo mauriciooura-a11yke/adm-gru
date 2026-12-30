@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-29T13:56:52-03:00",
+  "atualizado_em": "2026-12-29T23:57:47-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -89,7 +89,7 @@
       "servidores": [
         {
           "nome": "KATIA REGINA MARTINS VIANA",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Terça - 07:30 às 16:30",
           "dias_teletrabalho": "Segunda - 08:00 às 16:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "contato_chat": "katia.viana@unifesp.br",
@@ -97,7 +97,7 @@
         },
         {
           "nome": "PAULO APARECIDO MARQUES",
-          "situacao": "Em serviço",
+          "situacao": "Sem atendimento presencial",
           "dias_presenciais": "Segunda - 08:00 às 17:00; Terça - 08:00 às 17:00; Quarta - 08:00 às 17:00; Quinta - 08:00 às 17:00; Sexta - 08:00 às 17:00",
           "dias_teletrabalho": "",
           "contato_chat": "pamarques@unifesp.br",
@@ -367,31 +367,6 @@
       "semana": "atual",
       "setores": [
         {
-          "nome": "Controladoria",
-          "servidores": [
-            {
-              "nome": "KATIA REGINA MARTINS VIANA",
-              "horarios": [
-                {
-                  "inicio": "07:30",
-                  "fim": "16:30",
-                  "extra": false
-                }
-              ]
-            },
-            {
-              "nome": "PAULO APARECIDO MARQUES",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
           "nome": "Patrimônio",
           "servidores": [
             {
@@ -464,8 +439,16 @@
       ],
       "excecoes": [
         {
+          "setor": "Controladoria",
+          "nome": "KATIA REGINA MARTINS VIANA"
+        },
+        {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
+        },
+        {
+          "setor": "Controladoria",
+          "nome": "PAULO APARECIDO MARQUES"
         }
       ]
     },
@@ -474,21 +457,6 @@
       "dia_semana": "Quarta",
       "semana": "atual",
       "setores": [
-        {
-          "nome": "Controladoria",
-          "servidores": [
-            {
-              "nome": "PAULO APARECIDO MARQUES",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
         {
           "nome": "Infraestrutura",
           "servidores": [
@@ -573,6 +541,10 @@
           "nome": "MARISA LARANJEIRA BARBOZA"
         },
         {
+          "setor": "Controladoria",
+          "nome": "PAULO APARECIDO MARQUES"
+        },
+        {
           "setor": "Contratos",
           "nome": "RUTE DOURADO LOPES"
         }
@@ -583,21 +555,6 @@
       "dia_semana": "Quinta",
       "semana": "atual",
       "setores": [
-        {
-          "nome": "Controladoria",
-          "servidores": [
-            {
-              "nome": "PAULO APARECIDO MARQUES",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
         {
           "nome": "Segurança do Trabalho",
           "servidores": [
@@ -672,6 +629,10 @@
         {
           "setor": "Compras",
           "nome": "MICHELE LOPES DA CRUZ"
+        },
+        {
+          "setor": "Controladoria",
+          "nome": "PAULO APARECIDO MARQUES"
         }
       ]
     },
@@ -689,21 +650,6 @@
                 {
                   "inicio": "07:00",
                   "fim": "16:00",
-                  "extra": false
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "nome": "Controladoria",
-          "servidores": [
-            {
-              "nome": "PAULO APARECIDO MARQUES",
-              "horarios": [
-                {
-                  "inicio": "08:00",
-                  "fim": "17:00",
                   "extra": false
                 }
               ]
@@ -774,6 +720,10 @@
         {
           "setor": "Direção Administrativa",
           "nome": "MARISA LARANJEIRA BARBOZA"
+        },
+        {
+          "setor": "Controladoria",
+          "nome": "PAULO APARECIDO MARQUES"
         }
       ]
     },
