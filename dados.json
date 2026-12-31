@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-30T08:11:31-03:00",
+  "atualizado_em": "2026-12-30T23:57:46-03:00",
   "setores": [
     {
       "nome": "Almoxarifado",
@@ -210,8 +210,8 @@
         {
           "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO",
           "situacao": "Em serviço",
-          "dias_presenciais": "",
-          "dias_teletrabalho": "Segunda - 07:00 às 13:00; Terça - 07:00 às 13:00; Quarta - 07:29 às 13:00; Quinta - 07:00 às 13:00; Sexta - 10:00 às 16:00",
+          "dias_presenciais": "Sexta - 10:00 às 16:00",
+          "dias_teletrabalho": "Segunda - 07:00 às 13:00; Terça - 07:00 às 13:00; Quarta - 07:29 às 13:00; Quinta - 07:00 às 13:00",
           "contato_chat": "tatiane.macedo@unifesp.br",
           "ramal": 6173
         }
@@ -633,6 +633,10 @@
         {
           "setor": "Controladoria",
           "nome": "PAULO APARECIDO MARQUES"
+        },
+        {
+          "setor": "Gestão com Pessoas",
+          "nome": "TATIANE APARECIDA PINTO GONCALVES MACEDO"
         }
       ]
     },
